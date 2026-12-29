@@ -1,7 +1,5 @@
 # The Song on Repeat in Your Headphones the Longest
 
-One-line entry for the make.fun competition `u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63`.
+One line written to `/output/entry.txt` by `main.py` (Python standard library only). Final blind-round push, built fresh from the campaign spec and judge brief: a real named song, a rainy-November night-bus season, and the restart-before-the-last-chorus detail.
 
-Run `python3 main.py`; it writes the entry line to `/output/entry.txt`.
-
-> 'Vienna' by Billy Joel — 'slow down, you crazy child' on repeat all deadline week, a stranger in my headphones parenting me better than I do.
+Run: `python3 main.py`
